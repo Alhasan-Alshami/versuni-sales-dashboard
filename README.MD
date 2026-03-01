@@ -32,4 +32,5 @@ A simple interactive dashboard to show sales for Philips/Versuni products in Sau
 ---
 
 **Prepared by:** Alhasan Ahmed Alshami  
-**LinkedIn:** [linkedin.com/in/alhasan-alshami](https://linkedin.com/in/alhasan-alshami)
+**LinkedIn:** [linkedin.com/in/alhasan-alshami](https://www.linkedin.com/in/alhasan-alshami/)
+
